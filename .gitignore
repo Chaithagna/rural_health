@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Uploads
+uploads/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+ml-service/venv/
+ml-service/__pycache__/
+ml-service/*.pkl
+ml-service/model.pkl
+ml-service/symptom_encoder.pkl
+ml-service/disease_encoder.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build
+dist/
+build/
